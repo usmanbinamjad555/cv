@@ -59,6 +59,14 @@
     box-shadow:0 6px 20px rgba(43,212,180,.22);
   }
   a.cta:active{transform:translateY(1px)}
+  .cvrow{padding-right:9px}
+  .cvmain{display:flex;align-items:center;gap:13px;flex:1;min-width:0;
+          text-decoration:none;color:inherit}
+  a.dl{width:36px;height:36px;border-radius:10px;flex:none;text-decoration:none;
+       display:flex;align-items:center;justify-content:center;
+       border:1px solid rgba(43,212,180,.42);background:rgba(43,212,180,.10);
+       color:var(--teal);font-size:16px;font-weight:800;line-height:1}
+  a.dl:active{background:rgba(43,212,180,.22)}
   .cvactions{display:flex;gap:9px}
   .cvactions .cta{flex:1}
   a.cta2{
@@ -140,25 +148,19 @@
 
   <div class="pitch">I engineer AI products that ship.</div>
 
-  <div class="cvbox">
-    <div class="cvtop">
-      <span class="t">Curriculum Vitae</span>
-      <span class="pill">PDF</span>
-    </div>
-    <p>
-      One page — AI and full stack engineering, SehatSync, internships and freelance work.
-      Updated December 2026.
-    </p>
-    <div class="cvactions">
-      <a class="cta" href="Muhammad-Usman-CV.pdf" target="_blank" rel="noopener">View CV</a>
-      <a class="cta2" href="Muhammad-Usman-CV.pdf" download="Muhammad-Usman-CV.pdf">Download</a>
-    </div>
-  </div>
 
 
 
   <div class="lbl">Find me</div>
   <div class="links">
+    <div class="btn cvrow">
+      <a class="cvmain" href="Muhammad-Usman-CV.pdf" target="_blank" rel="noopener">
+        <span class="ic">▤</span>
+        <span class="tx"><b>Curriculum Vitae</b><small>PDF · one page</small></span>
+      </a>
+      <a class="dl" href="Muhammad-Usman-CV.pdf" download="Muhammad-Usman-CV.pdf"
+         aria-label="Download CV" title="Download">↓</a>
+    </div>
     <a class="btn" href="https://muhammadusman.sameemamjad.com/">
       <span class="ic">◆</span>
       <span class="tx"><b>Portfolio</b><small>muhammadusman.sameemamjad.com</small></span>
