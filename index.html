@@ -59,6 +59,16 @@
     box-shadow:0 6px 20px rgba(43,212,180,.22);
   }
   a.cta:active{transform:translateY(1px)}
+  .cvactions{display:flex;gap:9px}
+  .cvactions .cta{flex:1}
+  a.cta2{
+    display:flex;align-items:center;justify-content:center;
+    min-height:54px;padding:0 18px;border-radius:13px;text-decoration:none;
+    color:var(--ink);font-size:15px;font-weight:700;white-space:nowrap;
+    border:1px solid rgba(43,212,180,.45);background:rgba(43,212,180,.08);
+  }
+  a.cta2:active{background:rgba(43,212,180,.18)}
+  @media (max-width:340px){ .cvactions{flex-direction:column} }
 
   .avail{
     display:flex;align-items:center;gap:9px;
@@ -139,9 +149,10 @@
       One page — AI/ML engineering, SehatSync, internships and freelance work.
       Updated December 2026.
     </p>
-    <a class="cta" href="Muhammad-Usman-CV.pdf" target="_blank" rel="noopener">
-      Download CV (PDF) &nbsp;↓
-    </a>
+    <div class="cvactions">
+      <a class="cta" href="Muhammad-Usman-CV.pdf" target="_blank" rel="noopener">View CV</a>
+      <a class="cta2" href="Muhammad-Usman-CV.pdf" download="Muhammad-Usman-CV.pdf">Download</a>
+    </div>
   </div>
 
   <div class="avail"><span class="dot"></span> Available for freelance projects and full-time roles</div>
